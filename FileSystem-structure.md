@@ -1,2 +1,2 @@
-`/objects + /classes`
-         `+ /schemas`
+``/objects + /classes`
+         `+ /schemas``
