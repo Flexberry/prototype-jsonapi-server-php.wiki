@@ -1,0 +1,15 @@
+<pre><code>
+/objects + /classes + /domain1 + classDescFile1.php
+         |          |          + classDescFile2.php
+         |          |          + ...
+         |          + /domain2 + classDescFile1.php
+         |                     + classDescFile2.php
+         |                     + ...
+         + /schemas + /domain1 + classSchemaFile1.php
+                    |          + classSchemaFile2.php
+                    |          + ...
+                    + /domain2 + classDescFile1.php
+                               + classDescFile2.php
+                               + ...
+</code></pre>
+

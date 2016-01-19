@@ -1,2 +1,0 @@
-``/objects + /classes`
-         `+ /schemas``
