@@ -1,15 +1,15 @@
 
 <pre><code>
-/domains + /<domain1> + /class + /<classDescFile1>.php
+/domains + /<domain1> + /Models + /<classDescFile1>.php
          |            |        + /<classDescFile2>.php
          |            |        + ...
-         |            + /schema + /<classSchemaFile1>.php
+         |            + /Schemas + /<classSchemaFile1>.php
          |                      + /<classSchemaFile2>.php
          |                      + ...
-         + /<domain2> + /class + /<classDescFile1>.php
+         + /<domain2> + /Models + /<classDescFile1>.php
                       |        + /<classDescFile2>.php
                       |        + ...
-                      + /schema + /<classSchemaFile1>.php
+                      + /Schemas + /<classSchemaFile1>.php
                                 + /<classSchemaFile2>.php
                                 + ...
 </code></pre>
